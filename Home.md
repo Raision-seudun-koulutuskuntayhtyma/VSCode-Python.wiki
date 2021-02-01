@@ -1,1 +1,1 @@
-Welcome to the VSCode-Python wiki!
+Wikisivuilla on kerrottu, miten Windows pohjaiseen tietokoneeseen tai virtuaalikoneeseen luodaan Visual Studi Code -pohjainen Python-ohjelmointiympäristö. 
