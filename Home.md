@@ -1,4 +1,4 @@
-# Kevyt Python-ohelmointiympäsitö
+# Kevyt Python-ohelmointiympäristö
 Wikisivuilla on kerrottu, miten Windows pohjaiseen tietokoneeseen tai virtuaalikoneeseen luodaan Visual Studio Code -pohjainen Python-ohjelmointiympäristö.
 
 [1. Python -sivulla](https://github.com/Raision-seudun-koulutuskuntayhtyma/VSCode-Python/wiki/1.-Python) on selostettu Python-ohjelmointikielen asentaminen esitöineen.
