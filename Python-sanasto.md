@@ -1,1 +1,1 @@
-# Pyhton käsitteitä
+# Python käsitteitä
